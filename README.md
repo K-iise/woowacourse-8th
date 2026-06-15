@@ -2,41 +2,43 @@
 
 우아한테크코스 8기 백엔드 과정에서 진행한 미션과 학습 기록을 모아둔 인덱스입니다.
 
+> 각 미션의 **리뷰 PR** 링크에서 리뷰어와 주고받은 대화를 다시 볼 수 있습니다.
+
 ---
 
 ## 📚 프리코스
 
-| 주차 | 미션 | 레포 |
-|---|---|---|
-| 1주차 | 숫자야구 | [java-baseball-precourse](https://github.com/K-iise/java-baseball-precourse) |
-| 1주차 | 계산기 | [java-calculator-8](https://github.com/K-iise/java-calculator-8) |
-| 2주차 | 자동차 경주 | [java-racingcar-8](https://github.com/K-iise/java-racingcar-8) |
-| 3주차 | 로또 | [java-lotto-8](https://github.com/K-iise/java-lotto-8) |
-| 최종 | 행성 로또 | [java-planetlotto-8](https://github.com/K-iise/java-planetlotto-8) |
+| 주차 | 미션 | 레포 | 리뷰 PR |
+|---|---|---|---|
+| 1주차 | 숫자야구 | [java-baseball-precourse](https://github.com/K-iise/java-baseball-precourse) | — |
+| 1주차 | 계산기 | [java-calculator-8](https://github.com/K-iise/java-calculator-8) | [#335](https://github.com/woowacourse-precourse/java-calculator-8/pull/335) |
+| 2주차 | 자동차 경주 | [java-racingcar-8](https://github.com/K-iise/java-racingcar-8) | [#232](https://github.com/woowacourse-precourse/java-racingcar-8/pull/232) |
+| 3주차 | 로또 | [java-lotto-8](https://github.com/K-iise/java-lotto-8) | [#184](https://github.com/woowacourse-precourse/java-lotto-8/pull/184) |
+| 최종 | 행성 로또 | [java-planetlotto-8](https://github.com/K-iise/java-planetlotto-8) | [#105](https://github.com/woowacourse-precourse/java-planetlotto-8/pull/105) |
 
 ## 📚 레벨 1 — Java / OOP
 
-| 미션 | 레포 |
-|---|---|
-| 온보딩 | [gemini-canvas-mission](https://github.com/K-iise/gemini-canvas-mission) |
-| 블랙잭 사전학습 | [Pre-Blackjack](https://github.com/K-iise/Pre-Blackjack) |
-| 블랙잭 | [java-blackjack](https://github.com/K-iise/java-blackjack) |
-| 장기 | [java-janggi](https://github.com/K-iise/java-janggi) |
-| Today I Learn | [web-today-i-learn](https://github.com/K-iise/web-today-i-learn) |
-| 글쓰기 과제 | [woowa-writing](https://github.com/K-iise/woowa-writing) |
+| 미션 | 레포 | 리뷰 PR |
+|---|---|---|
+| 온보딩 | [gemini-canvas-mission](https://github.com/K-iise/gemini-canvas-mission) | [#90](https://github.com/woowacourse/gemini-canvas-mission/pull/90) |
+| 블랙잭 사전학습 | [Pre-Blackjack](https://github.com/K-iise/Pre-Blackjack) | — |
+| 블랙잭 | [java-blackjack](https://github.com/K-iise/java-blackjack) | [사이클1 #960](https://github.com/woowacourse/java-blackjack/pull/960) · [사이클2 #1089](https://github.com/woowacourse/java-blackjack/pull/1089) |
+| 장기 | [java-janggi](https://github.com/K-iise/java-janggi) | [사이클1 #251](https://github.com/woowacourse/java-janggi/pull/251) · [사이클2 #295](https://github.com/woowacourse/java-janggi/pull/295) |
+| Today I Learn | [web-today-i-learn](https://github.com/K-iise/web-today-i-learn) | [#93](https://github.com/woowacourse/web-today-i-learn/pull/93) |
+| 글쓰기 과제 | [woowa-writing](https://github.com/K-iise/woowa-writing) | [#1136](https://github.com/woowacourse/woowa-writing/pull/1136) |
 
 ## 📚 레벨 2 — Spring
 
-| 미션 | 레포 |
-|---|---|
-| 학습 테스트 | [spring-learning-test](https://github.com/K-iise/spring-learning-test) |
-| 방탈출 예약 관리 | [spring-roomescape-admin](https://github.com/K-iise/spring-roomescape-admin) |
-| 방탈출 사용자 예약 | [spring-roomescape-member](https://github.com/K-iise/spring-roomescape-member) |
-| 방탈출 예약 대기 | [spring-roomescape-waiting](https://github.com/K-iise/spring-roomescape-waiting) |
+| 미션 | 레포 | 리뷰 PR |
+|---|---|---|
+| 학습 테스트 | [spring-learning-test](https://github.com/K-iise/spring-learning-test) | — |
+| 방탈출 예약 관리 | [spring-roomescape-admin](https://github.com/K-iise/spring-roomescape-admin) | [#373](https://github.com/woowacourse/spring-roomescape-admin/pull/373) |
+| 방탈출 사용자 예약 | [spring-roomescape-member](https://github.com/K-iise/spring-roomescape-member) | [사이클1 #353](https://github.com/woowacourse/spring-roomescape-member/pull/353) · [사이클2 #452](https://github.com/woowacourse/spring-roomescape-member/pull/452) |
+| 방탈출 예약 대기 | [spring-roomescape-waiting](https://github.com/K-iise/spring-roomescape-waiting) | [사이클1 #343](https://github.com/woowacourse/spring-roomescape-waiting/pull/343) · [사이클2 #465](https://github.com/woowacourse/spring-roomescape-waiting/pull/465) |
 
 ## 📚 기타
 
-| 분류 | 레포 |
-|---|---|
-| 오픈미션 | [Chrono](https://github.com/K-iise/Chrono) |
-| 토비의 스프링 학습 | [toby-spring-lab](https://github.com/K-iise/toby-spring-lab) |
+| 분류 | 레포 | 리뷰 PR |
+|---|---|---|
+| 오픈미션 | [Chrono](https://github.com/K-iise/Chrono) | — |
+| 토비의 스프링 학습 | [toby-spring-lab](https://github.com/K-iise/toby-spring-lab) | — |
