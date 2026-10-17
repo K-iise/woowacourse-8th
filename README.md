@@ -37,7 +37,6 @@
 | 방탈출 예약 대기 | [spring-roomescape-waiting](https://github.com/K-iise/spring-roomescape-waiting) | [사이클1 #343](https://github.com/woowacourse/spring-roomescape-waiting/pull/343) · [사이클2 #465](https://github.com/woowacourse/spring-roomescape-waiting/pull/465) |
 | 방탈출 인증과 인가 (선택) | [spring-roomescape-auth](https://github.com/K-iise/spring-roomescape-auth) | [#58](https://github.com/woowacourse/spring-roomescape-auth/pull/58) |
 | 방탈출 외부 API 연동 (선택) | [spring-third-party-api](https://github.com/K-iise/spring-third-party-api) | — |
-| 방학 개인 미션 · 체스 | [spring-chess-game](https://github.com/K-iise/spring-chess-game) | — |
 
 ## 📚 레벨 3 — 팀 프로젝트
 
