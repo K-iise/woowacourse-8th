@@ -21,7 +21,6 @@
 | 미션 | 레포 | 리뷰 PR |
 |---|---|---|
 | 온보딩 | [gemini-canvas-mission](https://github.com/K-iise/gemini-canvas-mission) | [#90](https://github.com/woowacourse/gemini-canvas-mission/pull/90) |
-| 블랙잭 사전학습 | [Pre-Blackjack](https://github.com/K-iise/Pre-Blackjack) | — |
 | 블랙잭 | [java-blackjack](https://github.com/K-iise/java-blackjack) | [사이클1 #960](https://github.com/woowacourse/java-blackjack/pull/960) · [사이클2 #1089](https://github.com/woowacourse/java-blackjack/pull/1089) |
 | 장기 | [java-janggi](https://github.com/K-iise/java-janggi) | [사이클1 #251](https://github.com/woowacourse/java-janggi/pull/251) · [사이클2 #295](https://github.com/woowacourse/java-janggi/pull/295) |
 | Today I Learn | [web-today-i-learn](https://github.com/K-iise/web-today-i-learn) | [#93](https://github.com/woowacourse/web-today-i-learn/pull/93) |
