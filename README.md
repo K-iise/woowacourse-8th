@@ -25,7 +25,7 @@
 | 블랙잭 | [java-blackjack](https://github.com/K-iise/java-blackjack) | [사이클1 #960](https://github.com/woowacourse/java-blackjack/pull/960) · [사이클2 #1089](https://github.com/woowacourse/java-blackjack/pull/1089) |
 | 장기 | [java-janggi](https://github.com/K-iise/java-janggi) | [사이클1 #251](https://github.com/woowacourse/java-janggi/pull/251) · [사이클2 #295](https://github.com/woowacourse/java-janggi/pull/295) |
 | Today I Learn | [web-today-i-learn](https://github.com/K-iise/web-today-i-learn) | [#93](https://github.com/woowacourse/web-today-i-learn/pull/93) |
-| 글쓰기 과제 | [woowa-writing](https://github.com/K-iise/woowa-writing) | [#1136](https://github.com/woowacourse/woowa-writing/pull/1136) |
+| 글쓰기 과제 (레벨3) | [woowa-writing](https://github.com/K-iise/woowa-writing) | [#1136](https://github.com/woowacourse/woowa-writing/pull/1136) |
 
 ## 📚 레벨 2 — Spring
 
@@ -35,6 +35,23 @@
 | 방탈출 예약 관리 | [spring-roomescape-admin](https://github.com/K-iise/spring-roomescape-admin) | [#373](https://github.com/woowacourse/spring-roomescape-admin/pull/373) |
 | 방탈출 사용자 예약 | [spring-roomescape-member](https://github.com/K-iise/spring-roomescape-member) | [사이클1 #353](https://github.com/woowacourse/spring-roomescape-member/pull/353) · [사이클2 #452](https://github.com/woowacourse/spring-roomescape-member/pull/452) |
 | 방탈출 예약 대기 | [spring-roomescape-waiting](https://github.com/K-iise/spring-roomescape-waiting) | [사이클1 #343](https://github.com/woowacourse/spring-roomescape-waiting/pull/343) · [사이클2 #465](https://github.com/woowacourse/spring-roomescape-waiting/pull/465) |
+| 방탈출 인증과 인가 (선택) | [spring-roomescape-auth](https://github.com/K-iise/spring-roomescape-auth) | [#58](https://github.com/woowacourse/spring-roomescape-auth/pull/58) |
+| 방탈출 외부 API 연동 (선택) | [spring-third-party-api](https://github.com/K-iise/spring-third-party-api) | — |
+| 방학 개인 미션 · 체스 | [spring-chess-game](https://github.com/K-iise/spring-chess-game) | — |
+
+## 📚 레벨 3 — 팀 프로젝트
+
+| 프로젝트 | 레포 | 설명 |
+|---|---|---|
+| DFGG | [woowacourse-teams/2026-dfgg](https://github.com/woowacourse-teams/2026-dfgg) | 상대 조합 기반 LoL 아이템 추천 서비스 · [dfgg.pro](https://www.dfgg.pro/) · Riot 데이터 수집 파이프라인, 추천 엔진(LTR), 무중단 배포 담당 |
+
+## 📚 레벨 4 — 만들면서 배우는 스프링
+
+| 미션 | 레포 | 리뷰 PR |
+|---|---|---|
+| HTTP 서버 (Tomcat) | [java-http](https://github.com/K-iise/java-http) | [1단계 #1121](https://github.com/woowacourse/java-http/pull/1121) · [2단계 #1202](https://github.com/woowacourse/java-http/pull/1202) · [3단계 #1290](https://github.com/woowacourse/java-http/pull/1290) · [4단계 #1396](https://github.com/woowacourse/java-http/pull/1396) |
+| @MVC 프레임워크 | [java-mvc](https://github.com/K-iise/java-mvc) | [1단계 #1143](https://github.com/woowacourse/java-mvc/pull/1143) · [2단계 #1187](https://github.com/woowacourse/java-mvc/pull/1187) · [3단계 #1233](https://github.com/woowacourse/java-mvc/pull/1233) |
+| JDBC 라이브러리 | [java-jdbc](https://github.com/K-iise/java-jdbc) | 진행 중 |
 
 ## 📚 기타
 
